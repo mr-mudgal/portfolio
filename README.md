@@ -129,7 +129,5 @@ To host this portfolio live on your GitHub profile:
 4. Click **Save**. Your website will be live in seconds at `https://mr-mudgal.github.io/<repository-name>/`!
 
 ---
-
-<div align="center">
-  <p>© 2026 Rishabh Mudgal · Built with precision, code, and practical intelligence.</p>
-</div>
+<p align="center">Thank You</p>
+<pre align="center">⎬coded by⎨ ⌘‣ <a href="https://github.com/mr-mudgal" style="color: green; text-decoration: none">Mr. Mudgal</a> | <a href="https://linkedin.com/in/mr-mudgal" style="color: green; text-decoration: none">LinkedIn</a><br>Code with Intent;<br>Ship with Reliability.</pre>
