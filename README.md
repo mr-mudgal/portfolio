@@ -1,6 +1,5 @@
 <div align="center">
   <br />
-  <img src="https://raw.githubusercontent.com/mr-mudgal/mr-mudgal/main/header.svg" alt="Rishabh Mudgal Banner" onerror="this.style.display='none'" />
   <h1>Rishabh Mudgal — Portfolio</h1>
   <p><strong>AI &amp; Python Backend Engineer · LLM Orchestration · High-Performance Data Systems</strong></p>
 
