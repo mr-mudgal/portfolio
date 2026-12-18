@@ -1,0 +1,5 @@
+QuantQuery is a multi-tenant, RBAC-enforced enterprise Text-to-SQL and governance-aware Agentic RAG platform built for production AI analytics.
+
+It solves four critical enterprise AI failure modes with defense-in-depth: cross-tenant data leaks via dynamically introspected tenant-scoped SQLite TEMP VIEWs and sqlite3.set_authorizer(); over-privileged LLM tools via sqlparse AST validation and a LangGraph Human-in-the-Loop (HITL) DBA interrupt() approval gate; ungrounded or unsafe RAG via ACL-filtered ChromaDB HyDE retrieval, ms-marco-MiniLM-L-6-v2 Cross-Encoder reranking, and prompt-injection sanitization; and unsafe code execution via an ephemeral Docker sandbox (--network none, --read-only, non-root user) for pandas and matplotlib analysis.
+
+The platform also includes a Node.js/TypeScript split API gateway, a Flask SSE streaming and HITL resume backend, centralized init_chat_model routing (cloud | vllm | ollama) with TTFT/ITL/TPS telemetry, and an automated 18-case G-Eval CI regression gate in GitHub Actions.

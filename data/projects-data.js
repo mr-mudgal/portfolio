@@ -15,37 +15,126 @@ window.PORTFOLIO_PROJECTS = {
   // 1. AI / ML & GENERATIVE AI SYSTEMS (HIGH PRIORITY)
   // =========================================================================
 
-  // 1.1 Privacy-First Multi-Model LLM Terminal (Featured / Wide Rectangular)
-  llm_chatbot: {
-    id: "llm_chatbot",
-    title: "Privacy-Preserving Multi-Model LLM Terminal",
-    meta: "2024 · Presidio PII Anonymization · Ollama · Django REST · React 18 · SSE Streaming",
+  // 1.1 QuantQuery — Enterprise Text-to-SQL & Governance-Aware Agentic RAG (Featured / Wide Rectangular)
+  quantquery: {
+    id: "quantquery",
+    title: "QuantQuery — Multi-Tenant Text-to-SQL & Agentic RAG",
+    meta: "2026 · LangGraph · ChromaDB ACL · SQLite Zero-Trust · Docker Sandbox · Flask SSE · Node.js Gateway",
     category: "ai",
     featured: true,
     wide: true,
-    tags: ["Python 3.11", "Django REST", "Ollama", "Presidio PII Anonymizer", "React 18", "SSE Streaming", "Tailwind CSS", "Local AI"],
-    github: "https://github.com/mr-mudgal/LLM_ChatBot",
+    tags: ["Python 3.13", "LangGraph", "ChromaDB", "Cross-Encoder", "Flask SSE", "Node.js / TS", "Docker Sandbox", "G-Eval CI"],
+    github: "https://github.com/mr-mudgal/QuantQuery",
     liveUrl: "",
-    descriptionFile: "content/descriptions/projects/llm_chatbot.txt",
-    description: "A production-grade, privacy-first conversational AI terminal integrating Microsoft Presidio to detect and redact Personally Identifiable Information (PII) before routing prompts to local multi-model LLMs (Ollama / Llama 3.2), serving real-time Server-Sent Events (SSE) token streams to a modern React + Tailwind frontend with persistent chat window sessions.",
+    descriptionFile: "content/descriptions/projects/quantquery.txt",
+    description: "An end-to-end enterprise AI analytics platform combining Hierarchical LangGraph Orchestration, Zero-Trust SQLite & Docker Sandboxing, ACL-Filtered HyDE + Cross-Encoder RAG, Human-in-the-Loop DBA Approval, and Automated G-Eval CI Regression Gates.",
     highlights: [
-      "Automated PII Sanitization: Employs Microsoft Presidio AnalyzerEngine and AnonymizerEngine to automatically detect, mask, and redact sensitive personal identifiers (names, emails, phones, locations) before LLM ingestion.",
-      "Dynamic Multi-Model Local Inference: Programmatically inspects local Ollama engine instances via terminal subprocesses, enabling real-time runtime model switching (Llama 3.2, DeepSeek, etc.) with zero cloud data transmission.",
-      "Real-Time SSE Token Streaming: Leverages Django StreamingHttpResponse and Server-Sent Events (SSE) chunks for low-latency, character-by-character response delivery matching commercial LLM interfaces.",
-      "Session Context & History Persistence: Architected relational Django ORM schemas with UUID-tagged chat windows (ChatWindow & ChatHistory), multi-turn context retention, and user profile preferences.",
-      "Modern Responsive Terminal Frontend: Designed a sleek, keyboard-navigable React 18 + Tailwind CSS interface featuring dark/light/system theme toggles, Lucide icons, and code markdown formatting."
+      "Zero-Trust Multi-Tenant SQLite Sandbox: Dynamically introspects quantquery.db and exposes tenant-scoped TEMP VIEWs backed by sqlite3.set_authorizer(), sqlparse AST validation, and query_audit_log recording.",
+      "Human-in-the-Loop (HITL) DBA Gate: Pauses SQL execution via LangGraph interrupt() so an authorized DBA can inspect, edit, approve, or reject SQL in real time via the Web UI or /api/v1/admin/resume.",
+      "Two-Stage Governance-Aware RAG: Combines HyDE and ChromaDB ACL pre-filtering (tenant_id, is_active, allowed_roles) with ms-marco-MiniLM-L-6-v2 Cross-Encoder reranking and prompt-injection sanitization.",
+      "Ephemeral Docker Code Sandbox: Executes LLM-generated pandas/matplotlib scripts inside python:3.12-slim with --network none, --read-only, --memory=512m, --cpus=0.5, non-root user, and self-repair retries.",
+      "Split Gateway, Telemetry & G-Eval CI: Node.js/TypeScript gateway + Flask SSE backend with init_chat_model routing (cloud | vllm | ollama), TTFT/ITL/TPS telemetry, and an 18-case G-Eval GitHub Actions gate."
     ],
     roadmap: [
-      { phase: "Phase 1: Local RAG Pipeline", desc: "Vectorize uploaded enterprise documents using ChromaDB / FAISS for semantic context retrieval." },
-      { phase: "Phase 2: Multimodal File & OCR Ingestion", desc: "Integrate SuryaOCR / Tesseract to enable automated text extraction from scanned PDFs and images." },
-      { phase: "Phase 3: Agentic Tool Calling & Function Execution", desc: "Equip models with Python code execution and web search capabilities using local sandbox containers." }
+      { phase: "Phase 1: PostgreSQL RLS & Warehouse Connectors", desc: "Extend zero-trust tenant views to native PostgreSQL Row-Level Security and Snowflake/BigQuery adapters." },
+      { phase: "Phase 2: Multi-Chart Executive Dashboards", desc: "Stream interactive Plotly/Vega-Lite specifications directly from the Data Science sandbox." },
+      { phase: "Phase 3: Fine-Tuned SQL Critic Model", desc: "Add a lightweight local SQL verification model to catch subtle join/aggregation edge cases pre-HITL." }
     ],
     media: [
       {
         type: "image",
+        file: "media/projects/quantquery/ui_hitl_approval.png",
+        title: "User Query & HITL DBA Approval Gate",
+        caption: "Persona Bob Mercer submits an analytics query; the LangGraph Supervisor routes to sql_analytics and pauses at dba_interrupt for authorized DBA review."
+      },
+      {
+        type: "image",
+        file: "media/projects/quantquery/ui_approved_execution.png",
+        title: "Approved SQL Execution & Executive Result",
+        caption: "Authorized DBA Carol Lin approves the generated SQL query, resuming the LangGraph workflow to completion with full audit logging."
+      }
+    ]
+  },
+
+  // 1.2 Privacy-First Multi-Model LLM Terminal — HACKER_NET (Featured / Wide Rectangular)
+  llm_chatbot: {
+    id: "llm_chatbot",
+    title: "HACKER_NET — Privacy-First Multi-Model LLM Terminal",
+    meta: "2026 · Presidio PII Anonymization · Ollama · Django REST · React 18 · SSE Streaming · Ghost Protocol",
+    category: "ai",
+    featured: true,
+    wide: true,
+    tags: ["Python", "Django REST", "Ollama", "Presidio PII", "React 18", "Tailwind CSS", "JWT Auth", "SSE Streaming"],
+    github: "https://github.com/mr-mudgal/LLM_ChatBot",
+    liveUrl: "",
+    descriptionFile: "content/descriptions/projects/llm_chatbot.txt",
+    description: "A terminal-inspired, privacy-first full-stack AI workspace (HACKER_NET) powered by React 18, Django REST Framework, Ollama local LLMs, and Microsoft Presidio PII anonymization—featuring Ghost Protocol incognito mode, collapsible chat history, JWT auth, document uploads, and adaptive glassmorphic themes.",
+    highlights: [
+      "Automated PII Sanitization: Employs Microsoft Presidio AnalyzerEngine and AnonymizerEngine to detect and redact sensitive personal identifiers (names, emails, phones, locations) before LLM ingestion.",
+      "Ghost Protocol (Incognito Mode): One-click switch from HACKER_NET to GHOST_PROTOCOL for encrypted, unlogged conversations routed via /ask_chatbot_incognito without touching chat history.",
+      "Dynamic Multi-Model Local Inference: Discovers local Ollama models (Llama 3.2, Qwen 3.5, Nomic-Embed-Text) on the fly for 100% offline inference with zero cloud data leakage.",
+      "Real-Time SSE Token Streaming & History: Leverages Django StreamingHttpResponse for live token streaming, UUID-tagged ChatWindow threads, right-click rename/delete context menus, and JWT auto-logout.",
+      "Glassmorphic Adaptive UI: React 18 + Tailwind CSS workspace with collapsible HISTORY sidebar, .txt/.pdf document upload popup, and Light/Dark/System theme persistence."
+    ],
+    roadmap: [
+      { phase: "Phase 1: OCR & RAG for Uploaded Files", desc: "Extract text from scanned PDFs/images and index chunks for semantic retrieval over uploaded documents." },
+      { phase: "Phase 2: Context Window RAG", desc: "Semantic retrieval over long conversation histories to stay within local model token limits." },
+      { phase: "Phase 3: Voice & Vision Support", desc: "Add local STT/TTS audio controls and multimodal image input for vision-capable Ollama models." }
+    ],
+    media: [
+      {
+        type: "image",
+        file: "media/projects/llm_chatbot/02-main-chat-light-sidebar-open.png",
+        title: "HACKER_NET Main Chat Workspace (Sidebar Open)",
+        caption: "Collapsible HISTORY sidebar, live connection status, markdown-rendered responses, and bottom command bar with model selector."
+      },
+      {
+        type: "image",
+        file: "media/projects/llm_chatbot/03-main-chat-sidebar-collapsed.png",
+        title: "Main Chat Workspace (Sidebar Collapsed)",
+        caption: "Focused full-width terminal chat view with instant sidebar toggle and live model switching."
+      },
+      {
+        type: "image",
+        file: "media/projects/llm_chatbot/07-incognito-ghost-protocol.png",
+        title: "Ghost Protocol (Incognito Mode)",
+        caption: "One-click switch to GHOST_PROTOCOL for encrypted, unlogged conversations that never persist to chat history."
+      },
+      {
+        type: "image",
+        file: "media/projects/llm_chatbot/01-login-screen.png",
+        title: "System Login (SYSTEM_LOGIN)",
+        caption: "Glassmorphic authentication portal with JWT token issuance and user preference hydration."
+      },
+      {
+        type: "image",
+        file: "media/projects/llm_chatbot/04-settings-popup-menu.png",
+        title: "Settings Popup Menu",
+        caption: "Quick-access controls for Theme, Incognito mode, SSE Stream toggle, and session Logout."
+      },
+      {
+        type: "image",
+        file: "media/projects/llm_chatbot/05-settings-theme-expanded.png",
+        title: "Adaptive Theme Selector",
+        caption: "Expanded theme submenu supporting Light, Dark, and System modes persisted per user profile."
+      },
+      {
+        type: "image",
+        file: "media/projects/llm_chatbot/08-file-upload-popup.png",
+        title: "Document Upload Popup (.txt / .pdf)",
+        caption: "Attach text and PDF documents directly from the command bar for backend ingestion."
+      },
+      {
+        type: "image",
+        file: "media/projects/llm_chatbot/09-history-context-menu.png",
+        title: "History Thread Context Menu",
+        caption: "Right-click context menu on any sidebar thread to rename or delete individual conversations."
+      },
+      {
+        type: "image",
         file: "media/projects/llm_chatbot/architecture_pipeline.svg",
         title: "System Architecture & Processing Pipeline",
-        caption: "End-to-end flow: React 18 UI ➔ Django REST API ➔ Microsoft Presidio PII Masking ➔ Ollama Local LLMs (Llama 3.2) ➔ SSE Token Streaming."
+        caption: "End-to-end flow: React 18 UI ➔ Django REST API ➔ Microsoft Presidio PII Masking ➔ Ollama Local LLMs ➔ SSE Token Streaming."
       },
       {
         type: "image",
@@ -106,14 +195,54 @@ window.PORTFOLIO_PROJECTS = {
     ]
   },
 
-  // 1.2 ComfyUI Photorealistic Portrait Engine (Featured / Wide Rectangular)
+  // 1.4 Medium Summarizer Local AI Pipeline (Featured / Wide Rectangular)
+  summarizer: {
+    id: "summarizer",
+    title: "Medium Summarizer — Privacy-First AI Pipeline",
+    meta: "2025 · Local LLM Pipeline · DeepSeek-R1:8b · Ollama · Freedium · Python",
+    category: "ai",
+    featured: true,
+    wide: true,
+    tags: ["Python 3.13", "Ollama", "DeepSeek-R1:8b", "Freedium Bypass", "Local AI", "ETL Pipeline", "Privacy-First"],
+    github: "https://github.com/mr-mudgal/medium_premium_scrapper",
+    liveUrl: "",
+    descriptionFile: "content/descriptions/projects/summarizer.txt",
+    description: "An automated end-to-end local AI summarization pipeline that digests daily Medium blog newsletters, bypasses paywalls via Freedium, and generates structured executive briefs offline using DeepSeek-R1:8b via Ollama with 100% data privacy.",
+    highlights: [
+      "100% Offline & Private AI: Local DeepSeek-R1:8b inference via Ollama ensures zero personal data or reading logs leave your local machine.",
+      "Automated Paywall Ingestion: Automatically parses Gmail digest exports, rewrites restricted links to Freedium mirror endpoints, and extracts pristine article markdown.",
+      "Structured Markdown Briefs: Produces categorized executive digests featuring Key Insights, Implementation Takeaways, and Critical Quotes.",
+      "Zero-Config One-Click CLI: Engineered with a single JUST-RUN-ME.py entrypoint that handles dependency checks, Ollama socket validation, and directory initialization."
+    ],
+    roadmap: [
+      { phase: "Phase 1: Multi-Model Switching", desc: "Add dynamic runtime model selection between DeepSeek-R1 (deep reasoning), Llama 3.3 (high throughput), and Mistral Small." },
+      { phase: "Phase 2: Vector Search & Local RAG", desc: "Embed generated summaries into a local ChromaDB / SQLite vector store for natural language semantic search across your entire reading history." },
+      { phase: "Phase 3: Automated Audio Briefs", desc: "Connect local Kokoro / Piper TTS to convert generated summaries into 2-minute spoken podcast briefings." }
+    ],
+    media: [
+      {
+        type: "image",
+        file: "media/projects/summarizer/architecture_pipeline.svg",
+        title: "System Architecture & Processing Pipeline",
+        caption: "Automated ingestion flow: Email Digest ➔ Freedium Extraction ➔ Ollama DeepSeek-R1:8b ➔ Structured Briefs."
+      },
+      {
+        type: "image",
+        file: "media/projects/summarizer/prompt_intelligence_engine.svg",
+        title: "Prompt Intelligence & Output Schema",
+        caption: "DeepSeek reasoning prompt structure, markdown sanitization rules, and multi-tier digest formatting."
+      }
+    ]
+  },
+
+  // 1.5 ComfyUI Photorealistic Portrait Engine (Portrait)
   comfyui_portrait: {
     id: "comfyui_portrait",
     title: "ComfyUI Photorealistic Portrait & IP-Adapter FaceID Inpainting Engine",
     meta: "2024 · ComfyUI · SDXL Juggernaut v9 · YOLOv8 · IP-Adapter FaceID · 4x-UltraSharp",
     category: "ai",
-    featured: true,
-    wide: true,
+    featured: false,
+    wide: false,
     tags: ["ComfyUI", "SDXL (Juggernaut v9)", "IP-Adapter FaceID", "InsightFace", "YOLOv8 (Ultralytics)", "FaceDetailer", "Ultimate SD Upscale", "LoRA"],
     github: "https://github.com/mr-mudgal",
     liveUrl: "",
@@ -152,7 +281,7 @@ window.PORTFOLIO_PROJECTS = {
     ]
   },
 
-  // 1.3 Dual-GPU SDXL Multimodal Publishing Pipeline (Portrait)
+  // 1.6 Dual-GPU SDXL Multimodal Publishing Pipeline (Portrait)
   multimodal: {
     id: "multimodal",
     title: "Dual-GPU Multimodal Generative AI Publishing Pipeline",
@@ -199,59 +328,19 @@ window.PORTFOLIO_PROJECTS = {
     ]
   },
 
-  // 1.4 Medium Summarizer Local AI Pipeline (Portrait)
-  summarizer: {
-    id: "summarizer",
-    title: "Medium Summarizer — Privacy-First AI Pipeline",
-    meta: "2025 · Local LLM Pipeline · DeepSeek-R1:8b · Ollama · Freedium · Python",
-    category: "ai",
-    featured: false,
-    wide: false,
-    tags: ["Python 3.13", "Ollama", "DeepSeek-R1:8b", "Freedium Bypass", "Local AI", "ETL Pipeline", "Privacy-First"],
-    github: "https://github.com/mr-mudgal/medium_premium_scrapper",
-    liveUrl: "",
-    descriptionFile: "content/descriptions/projects/summarizer.txt",
-    description: "An automated end-to-end local AI summarization pipeline that digests daily Medium blog newsletters, bypasses paywalls via Freedium, and generates structured executive briefs offline using DeepSeek-R1:8b via Ollama with 100% data privacy.",
-    highlights: [
-      "100% Offline & Private AI: Local DeepSeek-R1:8b inference via Ollama ensures zero personal data or reading logs leave your local machine.",
-      "Automated Paywall Ingestion: Automatically parses Gmail digest exports, rewrites restricted links to Freedium mirror endpoints, and extracts pristine article markdown.",
-      "Structured Markdown Briefs: Produces categorized executive digests featuring Key Insights, Implementation Takeaways, and Critical Quotes.",
-      "Zero-Config One-Click CLI: Engineered with a single JUST-RUN-ME.py entrypoint that handles dependency checks, Ollama socket validation, and directory initialization."
-    ],
-    roadmap: [
-      { phase: "Phase 1: Multi-Model Switching", desc: "Add dynamic runtime model selection between DeepSeek-R1 (deep reasoning), Llama 3.3 (high throughput), and Mistral Small." },
-      { phase: "Phase 2: Vector Search & Local RAG", desc: "Embed generated summaries into a local ChromaDB / SQLite vector store for natural language semantic search across your entire reading history." },
-      { phase: "Phase 3: Automated Audio Briefs", desc: "Connect local Kokoro / Piper TTS to convert generated summaries into 2-minute spoken podcast briefings." }
-    ],
-    media: [
-      {
-        type: "image",
-        file: "media/projects/summarizer/architecture_pipeline.svg",
-        title: "System Architecture & Processing Pipeline",
-        caption: "Automated ingestion flow: Email Digest ➔ Freedium Extraction ➔ Ollama DeepSeek-R1:8b ➔ Structured Briefs."
-      },
-      {
-        type: "image",
-        file: "media/projects/summarizer/prompt_intelligence_engine.svg",
-        title: "Prompt Intelligence & Output Schema",
-        caption: "DeepSeek reasoning prompt structure, markdown sanitization rules, and multi-tier digest formatting."
-      }
-    ]
-  },
-
 
   // =========================================================================
   // 2. DATA ANALYTICS, BI & AUDIT ENGINES
   // =========================================================================
 
-  // 2.1 Cab Rides Pricing & Surge Analytics (Featured / Wide Rectangular)
+  // 2.1 Cab Rides Pricing & Surge Analytics (Portrait)
   cab_rides: {
     id: "cab_rides",
     title: "Cab Rides Pricing Dynamics & Surge Analytics",
     meta: "2024 · Data Analytics · Python · Pandas · Seaborn · Power BI · Excel",
     category: "data",
-    featured: true,
-    wide: true,
+    featured: false,
+    wide: false,
     tags: ["Python", "Pandas", "Matplotlib", "Seaborn", "Power BI", "Excel", "Pricing Analytics", "Surge Multipliers"],
     github: "https://github.com/mr-mudgal/cab-rides-analysis",
     liveUrl: "",
@@ -521,14 +610,14 @@ window.PORTFOLIO_PROJECTS = {
   // 3. PYTHON BACKEND ARCHITECTURE, AUTOMATION & SAAS
   // =========================================================================
 
-  // 3.1 Social Media Automation Matrix (Featured / Wide Rectangular)
+  // 3.1 Social Media Automation Matrix (Portrait)
   social: {
     id: "social",
     title: "Social Media Automation Matrix",
     meta: "2024 · Python Automation · Selenium · Anti-Bot Evasion · Colorama",
     category: "python",
-    featured: true,
-    wide: true,
+    featured: false,
+    wide: false,
     tags: ["Python 3.11", "Selenium", "Anti-Bot Bypass", "Colorama", "Session Persistence", "Pillow ETL", "Multi-Platform"],
     github: "https://github.com/mr-mudgal",
     liveUrl: "",

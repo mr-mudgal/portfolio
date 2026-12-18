@@ -1381,6 +1381,19 @@
   function getProjectVisualHtml(proj) {
     if (proj.visualHtml) return proj.visualHtml;
 
+    if (proj.id === "quantquery") {
+      return (
+        '<div class="project-card__visual project-card__visual--quantquery" style="display: grid; place-items: center; background: radial-gradient(circle at 42% 38%, #0f2942, #090d1a 66%);" aria-hidden="true">' +
+        '<div class="visual-window visual-window--pipeline" style="border-color: rgba(107, 231, 255, 0.32);">' +
+        '<div class="visual-window__bar"><i></i><i></i><i></i><span style="margin-left:auto; font-family:var(--mono); font-size:0.55rem; color:#6be7ff; font-weight:700;">LANGGRAPH · HITL DBA · ZERO-TRUST SQL</span></div>' +
+        '<div class="visual-mail" style="border-color:rgba(107, 231, 255, 0.25); background:rgba(107, 231, 255, 0.06);"><span class="visual-mail__sender" style="color:var(--cyan);">Supervisor ➔ SQL Subgraph (HyDE + AST) ➔ DBA interrupt()</span><span class="visual-mail__line" style="background:rgba(107, 231, 255, 0.3);"></span><span class="visual-mail__line visual-mail__line--short" style="background:rgba(107, 231, 255, 0.2);"></span></div>' +
+        '<div class="visual-flow" style="color:#d2f7ff;"><span>ACL ChromaDB</span><b>➔</b><span style="color:var(--lime);">SQLite TEMP VIEW</span><b>➔</b><span>Docker Sandbox</span></div>' +
+        '<div class="visual-output" style="border-color:rgba(199, 255, 123, 0.25); background:rgba(199, 255, 123, 0.07); color:#ddffb0;"><span class="visual-output__pulse" style="background:var(--lime); box-shadow:0 0 0.5rem var(--lime);"></span><span>Multi-Tenant RBAC · G-Eval CI Gate · PII Redacted Reports</span></div>' +
+        '</div>' +
+        '</div>'
+      );
+    }
+
     if (proj.id === "llm_chatbot") {
       return (
         '<div class="project-card__visual project-card__visual--llm-chatbot" style="display: grid; place-items: center; background: radial-gradient(circle at 45% 38%, #1e1b4b, #090d1a 64%);" aria-hidden="true">' +

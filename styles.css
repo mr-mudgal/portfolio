@@ -1223,11 +1223,15 @@ html[data-theme="light"] .project-modal__dialog {
   position: absolute;
   top: 1.25rem;
   right: 1.25rem;
+  z-index: 30;
   width: 2.6rem;
   height: 2.6rem;
   border-radius: 50%;
   border: 1px solid var(--line-strong);
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(10, 12, 26, 0.85);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
   color: var(--ink);
   display: grid;
   place-items: center;
@@ -1239,11 +1243,12 @@ html[data-theme="light"] .project-modal__dialog {
   transform: scale(1.1);
   border-color: var(--cyan);
   color: var(--cyan);
-  background: rgba(107, 231, 255, 0.12);
+  background: rgba(107, 231, 255, 0.18);
 }
 html[data-theme="light"] .project-modal__close {
-  background: rgba(18, 24, 56, 0.05);
-  border-color: rgba(18, 24, 56, 0.18);
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(18, 24, 56, 0.22);
+  box-shadow: 0 4px 14px rgba(18, 24, 56, 0.14);
   color: #0a0d1a;
 }
 
